@@ -16,8 +16,8 @@ O projeto foi desenvolvido com foco em **usabilidade, aprendizado rápido e nave
 
 ## 🌐 Acesse o Guia
 
-📎 [Clique aqui para visualizar o projeto online](https://SEU_USUARIO.github.io/devdocs_explores_guia_linguagens/)  
-*(Substitua `SEU_USUARIO` pelo seu nome de usuário do GitHub)*
+📎 [Clique aqui para visualizar o projeto online](https://esparta009boy.github.io/Dev_Docs_Explorer/)  
+
 
 ---
 
@@ -52,4 +52,4 @@ O projeto foi desenvolvido com foco em **usabilidade, aprendizado rápido e nave
 
 1. Faça o download ou clone o repositório:
    ```bash
-   git clone https://github.com/SEU_USUARIO/devdocs_explores_guia_linguagens
+   git clone https://esparta009boy.github.io/Dev_Docs_Explorer/
