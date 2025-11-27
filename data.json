@@ -1,0 +1,387 @@
+[
+  {
+    "nome": "Angular",
+    "descricao": "Plataforma de desenvolvimento robusta e abrangente, baseada em TypeScript, para construir aplicações web de grande escala.",
+    "data_criacao": "2016",
+    "link": "https://angular.io/",
+    "icon_class": "devicon-angularjs-plain",
+    "tags": [
+      "Framework",
+      "Frontend",
+      "TypeScript",
+      "SSR"
+    ]
+  },
+  {
+    "nome": "Assembly",
+    "descricao": "Linguagem de programação de baixo nível que representa as instruções de máquina de uma arquitetura de computador específica. Usada para otimização de performance e interação direta com o hardware.",
+    "data_criacao": "1949",
+    "link": "https://en.wikipedia.org/wiki/Assembly_language",
+    "icon_class": "devicon-devicon-plain",
+    "tags": [
+      "Linguagem de Programação",
+      "Baixo Nível",
+      "Sistemas",
+      "Performance"
+    ]
+  },
+  {
+    "nome": "AWS Lambda",
+    "descricao": "Serviço de computação serverless da AWS que permite executar código sem provisionar ou gerenciar servidores.",
+    "data_criacao": "2014",
+    "link": "https://aws.amazon.com/lambda/",
+    "icon_class": "devicon-amazonwebservices-original",
+    "tags": [
+      "Serverless",
+      "Backend",
+      "Automação",
+      "AWS"
+    ]
+  },
+  {
+    "nome": "C",
+    "descricao": "Uma das linguagens de programação mais influentes e amplamente utilizadas, conhecida por sua eficiência. É a base para muitas outras linguagens e sistemas operacionais.",
+    "data_criacao": "1972",
+    "link": "https://en.cppreference.com/w/c/language",
+    "icon_class": "devicon-c-plain",
+    "tags": ["Linguagem de Programação", "Sistemas", "Performance", "Baixo Nível"]
+  },
+  {
+    "nome": "C# (C Sharp)",
+    "descricao": "Linguagem de programação moderna, orientada a objetos, desenvolvida pela Microsoft como parte da plataforma .NET.",
+    "data_criacao": "2000",
+    "link": "https://docs.microsoft.com/en-us/dotnet/csharp/",
+    "icon_class": "devicon-csharp-plain",
+    "tags": [
+      "Linguagem de Programação",
+      "Microsoft",
+      "Backend",
+      ".NET"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Plataforma que utiliza containers para empacotar aplicações e suas dependências, garantindo que rodem de forma consistente em qualquer ambiente.",
+    "data_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "icon_class": "devicon-docker-plain",
+    "tags": [
+      "Containerização",
+      "DevOps",
+      "Sistemas",
+      "Automação"
+    ]
+  },
+  {
+    "nome": "Flutter",
+    "descricao": "Kit de desenvolvimento de UI do Google para criar aplicativos compilados nativamente para celular, web e desktop a partir de um único código-fonte.",
+    "data_criacao": "2017",
+    "link": "https://flutter.dev/",
+    "icon_class": "devicon-flutter-plain",
+    "tags": [
+      "Framework",
+      "Desenvolvimento Mobile",
+      "Frontend",
+      "UI"
+    ]
+  },
+  {
+    "nome": "GitLab CI",
+    "descricao": "Ferramenta de Integração Contínua e Entrega Contínua (CI/CD) integrada ao GitLab para automatizar os pipelines de desenvolvimento.",
+    "data_criacao": "2014",
+    "link": "https://docs.gitlab.com/ee/ci/",
+    "icon_class": "devicon-gitlab-plain",
+    "tags": [
+      "CI/CD",
+      "DevOps",
+      "Automação",
+      "Sistemas"
+    ]
+  },
+  {
+    "nome": "Go (Golang)",
+    "descricao": "Linguagem de programação desenvolvida pelo Google focada em eficiência, concorrência e simplicidade de sintaxe.",
+    "data_criacao": "2009",
+    "link": "https://golang.org/",
+    "icon_class": "devicon-go-original-wordmark",
+    "tags": [
+      "Linguagem de Programação",
+      "Backend",
+      "Concorrência",
+      "Sistemas"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Linguagem de consulta para APIs desenvolvida pelo Facebook, permitindo aos clientes solicitar exatamente os dados de que necessitam.",
+    "data_criacao": "2015",
+    "link": "https://graphql.org/",
+    "icon_class": "devicon-graphql-plain",
+    "tags": [
+      "Linguagem de Consulta",
+      "API",
+      "Frontend",
+      "Backend"
+    ]
+  },
+  {
+    "nome": "Java",
+    "descricao": "Linguagem de programação orientada a objetos, robusta e de propósito geral. É amplamente utilizada para desenvolvimento de aplicações corporativas, mobile (Android) e sistemas de grande escala.",
+    "data_criacao": "1995",
+    "link": "https://www.java.com/",
+    "icon_class": "devicon-java-plain",
+    "tags": [
+      "Linguagem de Programação",
+      "Backend",
+      "Android",
+      "Sistemas"
+    ]
+  },
+  {
+    "nome": "JavaScript",
+    "descricao": "Linguagem de programação essencial para a web, que roda no lado do cliente (navegador) e do servidor (Node.js). Permite a criação de páginas web dinâmicas e interativas.",
+    "data_criacao": "1995",
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript",
+    "icon_class": "devicon-javascript-plain",
+    "tags": [
+      "Linguagem de Programação",
+      "Frontend",
+      "Backend",
+      "Web"
+    ]
+  },
+  {
+    "nome": "Kafka",
+    "descricao": "Plataforma distribuída de streaming de eventos projetada para lidar com grandes volumes de dados em tempo real.",
+    "data_criacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "icon_class": "devicon-apachekafka-original",
+    "tags": [
+      "Sistema de Mensageria",
+      "Streaming",
+      "Backend",
+      "Sistemas"
+    ]
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Linguagem de programação moderna, estaticamente tipada, que roda na JVM e é a linguagem preferida para desenvolvimento Android.",
+    "data_criacao": "2011",
+    "link": "https://kotlinlang.org/",
+    "icon_class": "devicon-kotlin-plain",
+    "tags": [
+      "Linguagem de Programação",
+      "JVM",
+      "Android",
+      "Backend"
+    ]
+  },
+  {
+    "nome": "Kubernetes",
+    "descricao": "Sistema open source para automatizar a implantação, escalonamento e gerenciamento de aplicações em containers.",
+    "data_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "icon_class": "devicon-kubernetes-plain",
+    "tags": [
+      "Orquestração",
+      "Containers",
+      "Sistemas",
+      "DevOps"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Banco de dados NoSQL orientado a documentos que oferece alta disponibilidade e escalabilidade horizontal.",
+    "data_criacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "icon_class": "devicon-mongodb-plain",
+    "tags": [
+      "Banco de Dados",
+      "NoSQL",
+      "Backend",
+      "Cache"
+    ]
+  },
+  {
+    "nome": "Next.js",
+    "descricao": "Framework React full-stack que habilita renderização do lado do servidor (SSR), geração de sites estáticos (SSG) e roteamento fácil.",
+    "data_criacao": "2016",
+    "link": "https://nextjs.org/",
+    "icon_class": "devicon-nextjs-original",
+    "tags": [
+      "Framework",
+      "React",
+      "Frontend",
+      "Backend"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Um ambiente de execução JavaScript assíncrono e orientado a eventos para construir aplicações de rede escaláveis no lado do servidor.",
+    "data_criacao": "2009",
+    "link": "https://nodejs.org/",
+    "icon_class": "devicon-nodejs-plain",
+    "tags": [
+      "Backend",
+      "Web",
+      "API",
+      "JavaScript"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Sistema de gerenciamento de banco de dados objeto-relacional open source conhecido por sua robustez e conformidade com padrões SQL.",
+    "data_criacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "icon_class": "devicon-postgresql-plain",
+    "tags": [
+      "Banco de Dados",
+      "Relacional",
+      "SQL",
+      "Backend"
+    ]
+  },
+  {
+    "nome": "Python",
+    "descricao": "Linguagem de programação de alto nível, interpretada, conhecida por sua sintaxe clara e legível. Amplamente utilizada em desenvolvimento web, ciência de dados, automação e inteligência artificial.",
+    "data_criacao": "1991",
+    "link": "https://www.python.org/",
+    "icon_class": "devicon-python-plain",
+    "tags": [
+      "Linguagem de Programação",
+      "Backend",
+      "Data Science",
+      "Automação"
+    ]
+  },
+  {
+    "nome": "React",
+    "descricao": "Biblioteca JavaScript declarativa e baseada em componentes para construir interfaces de usuário, mantida pelo Facebook (Meta).",
+    "data_criacao": "2013",
+    "link": "https://reactjs.org/",
+    "icon_class": "devicon-react-original",
+    "tags": [
+      "Biblioteca",
+      "Frontend",
+      "UI",
+      "JavaScript"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Armazenamento de estrutura de dados em memória, open source, usado como cache, message broker e banco de dados NoSQL.",
+    "data_criacao": "2009",
+    "link": "https://redis.io/",
+    "icon_class": "devicon-redis-plain",
+    "tags": [
+      "Banco de Dados",
+      "Cache",
+      "Performance",
+      "Backend"
+    ]
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Linguagem de programação focada em segurança, performance e concorrência, garantindo segurança de memória sem garbage collector.",
+    "data_criacao": "2010",
+    "link": "https://www.rust-lang.org/",
+    "icon_class": "devicon-rust-plain",
+    "tags": [
+      "Linguagem de Programação",
+      "Sistemas",
+      "Performance",
+      "Segurança"
+    ]
+  },
+  {
+    "nome": "Solidity",
+    "descricao": "Linguagem de programação orientada a contratos para escrever Smart Contracts, frequentemente usada na plataforma Ethereum.",
+    "data_criacao": "2014",
+    "link": "https://soliditylang.org/",
+    "icon_class": "devicon-solidity-plain",
+    "tags": [
+      "Linguagem de Programação",
+      "Blockchain",
+      "Backend",
+      "Segurança"
+    ]
+  },
+  {
+    "nome": "Spring Boot",
+    "descricao": "Extensão do framework Spring para facilitar a criação de aplicações Spring autônomas e de grau de produção com configuração mínima.",
+    "data_criacao": "2014",
+    "link": "https://spring.io/projects/spring-boot",
+    "icon_class": "devicon-spring-plain",
+    "tags": [
+      "Framework",
+      "Backend",
+      "Java",
+      "API"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descricao": "Um framework de frontend reativo que compila componentes em código JavaScript altamente eficiente no tempo de build, minimizando o trabalho no navegador.",
+    "data_criacao": "2016",
+    "link": "https://svelte.dev/",
+    "icon_class": "devicon-svelte-plain",
+    "tags": [
+      "Framework",
+      "Frontend",
+      "Compilador",
+      "Performance"
+    ]
+  },
+  {
+    "nome": "Swift",
+    "descricao": "Linguagem de programação moderna, poderosa e intuitiva desenvolvida pela Apple para construir apps para iOS, macOS e tvOS.",
+    "data_criacao": "2014",
+    "link": "https://www.swift.org/",
+    "icon_class": "devicon-swift-plain",
+    "tags": [
+      "Linguagem de Programação",
+      "iOS",
+      "Mobile",
+      "Apple"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite definir e provisionar recursos de infraestrutura em nuvem de forma declarativa.",
+    "data_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "icon_class": "devicon-terraform-plain",
+    "tags": [
+      "DevOps",
+      "Automação",
+      "CI/CD",
+      "Sistemas"
+    ]
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "Um superset tipado do JavaScript que compila para JavaScript puro, melhorando a escalabilidade e a manutenção do código.",
+    "data_criacao": "2012",
+    "link": "https://www.typescriptlang.org/",
+    "icon_class": "devicon-typescript-plain",
+    "tags": [
+      "Linguagem de Programação",
+      "JavaScript",
+      "Frontend",
+      "Backend"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Framework progressivo de JavaScript para a construção de interfaces de usuário e Single Page Applications (SPAs).",
+    "data_criacao": "2014",
+    "link": "https://vuejs.org/",
+    "icon_class": "devicon-vuejs-plain",
+    "tags": [
+      "Framework",
+      "Frontend",
+      "JavaScript",
+      "SPA"
+    ]
+  }
+]

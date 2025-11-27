@@ -1,0 +1,154 @@
+{
+    "framework": {
+        "titulo": "O que é um Framework?",
+        "descricao": "Um framework é uma estrutura de código pré-definida que serve como base para o desenvolvimento de software. Ele oferece um conjunto de ferramentas, bibliotecas e padrões de projeto para resolver problemas comuns, permitindo que os desenvolvedores se concentrem na lógica específica da aplicação, em vez de reinventar a roda. Exemplos: Angular, Vue.js, Spring Boot."
+    },
+    "frontend": {
+        "titulo": "O que é Frontend?",
+        "descricao": "Frontend refere-se à parte de uma aplicação com a qual o usuário interage diretamente. É tudo o que você vê e experiencia no navegador, incluindo o design, os botões, os textos e as animações. As principais tecnologias de frontend são HTML, CSS e JavaScript (e seus frameworks/bibliotecas)."
+    },
+    "backend": {
+        "titulo": "O que é Backend?",
+        "descricao": "Backend é a parte da aplicação que funciona nos bastidores, no servidor. É responsável por gerenciar o banco de dados, a lógica de negócios, a autenticação de usuários e garantir que o frontend tenha os dados de que precisa. O usuário não vê o backend, mas ele é essencial para o funcionamento de quase toda aplicação web."
+    },
+    "linguagem de programação": {
+        "titulo": "O que é uma Linguagem de Programação?",
+        "descricao": "É um conjunto de regras e instruções formais usado para escrever código que um computador pode entender e executar. As linguagens permitem que os humanos 'conversem' com as máquinas para criar software, sites, aplicativos e muito mais. Exemplos: Python, JavaScript, Java, C#."
+    },
+    "banco de dados": {
+        "titulo": "O que é um Banco de Dados?",
+        "descricao": "Um banco de dados é um sistema organizado para armazenar, gerenciar e recuperar grandes volumes de informações de forma eficiente e segura. Eles são a espinha dorsal de aplicações que precisam persistir dados, como redes sociais, e-commerces e sistemas de gerenciamento. Podem ser relacionais (SQL) ou não relacionais (NoSQL)."
+    },
+    "devops": {
+        "titulo": "O que é DevOps?",
+        "descricao": "DevOps é uma cultura e um conjunto de práticas que unem o desenvolvimento de software (Dev) e as operações de TI (Ops). O objetivo é automatizar e integrar os processos entre as equipes de desenvolvimento e operações para que possam construir, testar e lançar software de forma mais rápida, frequente e confiável."
+    },
+    "containerização": {
+        "titulo": "O que é Containerização?",
+        "descricao": "Containerização é uma forma de virtualização que empacota uma aplicação e todas as suas dependências (bibliotecas, configurações, etc.) em uma única unidade chamada 'container'. Isso garante que a aplicação funcione de forma consistente em qualquer ambiente, seja no computador do desenvolvedor, em um servidor de testes ou na nuvem. Docker é a ferramenta mais popular para isso."
+    },
+    "ci/cd": {
+        "titulo": "O que é CI/CD?",
+        "descricao": "CI/CD significa Integração Contínua (Continuous Integration) e Entrega Contínua (Continuous Delivery/Deployment). É uma prática de DevOps que automatiza o processo de build, teste e implantação de código. A CI garante que o novo código se integre bem ao existente, enquanto a CD automatiza o lançamento das novas versões para os usuários."
+    },
+    "serverless": {
+        "titulo": "O que é Serverless?",
+        "descricao": "Serverless (ou computação sem servidor) é um modelo de execução em nuvem onde o provedor de nuvem (como a AWS) gerencia dinamicamente a alocação de recursos de máquina. Você escreve o código em forma de funções e não se preocupa com servidores, provisionamento ou escalabilidade. O código só é executado quando necessário, e você paga apenas pelo tempo de execução."
+    },
+    "typescript": {
+        "titulo": "O que é TypeScript?",
+        "descricao": "TypeScript é um superset (uma extensão) do JavaScript desenvolvido pela Microsoft. Ele adiciona tipagem estática opcional à linguagem, o que ajuda a detectar erros durante o desenvolvimento (em vez de apenas na execução), tornando o código mais robusto, legível e fácil de manter, especialmente em projetos grandes."
+    },
+    "baixo nível": {
+        "titulo": "O que é uma Linguagem de Baixo Nível?",
+        "descricao": "Uma linguagem de programação de baixo nível é aquela que oferece pouca ou nenhuma abstração do hardware do computador. Ela está muito próxima da linguagem de máquina, permitindo controle direto sobre o processador e a memória. Exemplos incluem Assembly e a linguagem C."
+    },
+    "sistemas": {
+        "titulo": "O que é Programação de Sistemas?",
+        "descricao": "Programação de sistemas envolve a criação de software que gerencia e opera o hardware do computador, como sistemas operacionais, drivers de dispositivo e compiladores. Essas aplicações exigem alta performance e acesso direto aos recursos do sistema, sendo comumente desenvolvidas em linguagens como C, C++ e Rust."
+    },
+    "performance": {
+        "titulo": "O que é Performance em Software?",
+        "descricao": "Performance (ou desempenho) refere-se à eficiência com que um software utiliza os recursos computacionais (CPU, memória, rede) para realizar uma tarefa. Um software de alta performance é rápido, responsivo e escalável, consumindo o mínimo de recursos necessário."
+    },
+    "backend": {
+        "titulo": "O que é Backend?",
+        "descricao": "Backend é a parte da aplicação que funciona nos bastidores, no servidor. É responsável por gerenciar o banco de dados, a lógica de negócios, a autenticação de usuários e garantir que o frontend tenha os dados de que precisa. O usuário não vê o backend, mas ele é essencial para o funcionamento de quase toda aplicação web."
+    },
+    ".net": {
+        "titulo": "O que é a Plataforma .NET?",
+        "descricao": "O .NET é uma plataforma de desenvolvimento gratuita e de código aberto criada pela Microsoft. Ela permite construir diversos tipos de aplicações (web, mobile, desktop, jogos, IoT) usando linguagens como C#, F# e Visual Basic. É conhecida por sua robustez, performance e vasto ecossistema."
+    },
+    "desenvolvimento mobile": {
+        "titulo": "O que é Desenvolvimento Mobile?",
+        "descricao": "Desenvolvimento mobile é o processo de criação de software para dispositivos móveis, como smartphones e tablets. Pode ser feito de forma nativa (usando Swift/Kotlin para iOS/Android), ou usando frameworks multiplataforma como Flutter e React Native, que permitem criar apps para ambos os sistemas com um único código-base."
+    },
+    "ui": {
+        "titulo": "O que é UI (User Interface)?",
+        "descricao": "UI (User Interface ou Interface do Usuário) é o meio pelo qual uma pessoa interage com uma máquina ou software. No desenvolvimento de software, UI refere-se aos elementos visuais de uma aplicação, como botões, menus, ícones e layout. Um bom design de UI é visualmente agradável, consistente e intuitivo."
+    },
+    "automação": {
+        "titulo": "O que é Automação?",
+        "descricao": "Em tecnologia, automação é o uso de software para executar tarefas repetitivas sem intervenção humana. Isso aumenta a eficiência, reduz erros e libera os desenvolvedores para se concentrarem em tarefas mais complexas. É um pilar fundamental do DevOps, usado em testes, builds e implantações (CI/CD)."
+    },
+    "concorrência": {
+        "titulo": "O que é Concorrência?",
+        "descricao": "Concorrência é a capacidade de um sistema executar múltiplas tarefas ou processos de forma simultânea, ou que pareçam simultâneas. Em programação, isso é crucial para aplicações que precisam lidar com várias operações ao mesmo tempo, como servidores web e sistemas de processamento de dados. Linguagens como Go e Rust são projetadas com forte suporte à concorrência."
+    },
+    "api": {
+        "titulo": "O que é uma API?",
+        "descricao": "API (Application Programming Interface ou Interface de Programação de Aplicações) é um conjunto de regras e definições que permite que diferentes sistemas de software se comuniquem. Ela atua como um 'contrato' que define como solicitar e receber dados ou funcionalidades de outro serviço, sem precisar conhecer sua implementação interna."
+    },
+    "android": {
+        "titulo": "O que é Desenvolvimento Android?",
+        "descricao": "Android é o sistema operacional móvel desenvolvido pelo Google. O desenvolvimento de aplicativos para Android é feito primariamente usando as linguagens Kotlin (preferencial) e Java. O ambiente de desenvolvimento oficial é o Android Studio."
+    },
+    "web": {
+        "titulo": "O que é Desenvolvimento Web?",
+        "descricao": "Desenvolvimento Web é a área focada na construção de sites e aplicações que rodam em um navegador. Envolve o frontend (o que o usuário vê, feito com HTML, CSS, JavaScript) e o backend (a lógica no servidor, que pode usar linguagens como Node.js, Python, Java, etc.)."
+    },
+    "streaming": {
+        "titulo": "O que é Streaming de Dados?",
+        "descricao": "Streaming de dados é o processo de transmitir e processar dados de forma contínua e em tempo real, à medida que são gerados. É usado em sistemas que precisam reagir instantaneamente a novos eventos, como análise de fraudes, monitoramento de redes sociais e plataformas de vídeo. Kafka é uma ferramenta popular para isso."
+    },
+    "jvm": {
+        "titulo": "O que é a JVM?",
+        "descricao": "A JVM (Java Virtual Machine ou Máquina Virtual Java) é um ambiente de execução que permite que programas escritos em linguagens como Java, Kotlin e Scala rodem em qualquer sistema operacional sem modificação. Ela gerencia a memória e converte o código compilado (bytecode) em instruções nativas da máquina."
+    },
+    "orquestração": {
+        "titulo": "O que é Orquestração de Containers?",
+        "descricao": "Orquestração de containers é a automação da implantação, gerenciamento, escalonamento e rede de containers. Ferramentas como Kubernetes automatizam essas tarefas complexas, garantindo que as aplicações em containers funcionem de forma confiável e eficiente em larga escala."
+    },
+    "nosql": {
+        "titulo": "O que é um Banco de Dados NoSQL?",
+        "descricao": "NoSQL (geralmente interpretado como 'Not only SQL') refere-se a bancos de dados que não usam o modelo relacional tradicional (tabelas com linhas e colunas). Eles são otimizados para modelos de dados específicos (documentos, grafos, chave-valor) e oferecem grande flexibilidade e escalabilidade horizontal. MongoDB e Redis são exemplos populares."
+    },
+    "react": {
+        "titulo": "O que é React?",
+        "descricao": "React é uma biblioteca JavaScript para construir interfaces de usuário (UI). Criada pelo Facebook, ela permite desenvolver componentes de UI reutilizáveis e gerencia de forma eficiente a atualização da tela quando os dados da aplicação mudam. É uma das tecnologias mais populares para desenvolvimento frontend."
+    },
+    "ssr": {
+        "titulo": "O que é SSR (Server-Side Rendering)?",
+        "descricao": "SSR (Renderização no Lado do Servidor) é uma técnica onde a página HTML de um site é gerada no servidor em vez de no navegador do cliente. Isso melhora o tempo de carregamento inicial e a otimização para motores de busca (SEO). Frameworks como o Next.js são especializados em SSR."
+    },
+    "sql": {
+        "titulo": "O que é SQL?",
+        "descricao": "SQL (Structured Query Language) é a linguagem padrão para gerenciar e manipular dados em bancos de dados relacionais. Com SQL, é possível criar, ler, atualizar e deletar dados, além de definir e modificar a estrutura do banco de dados. É uma habilidade fundamental para quem trabalha com dados."
+    },
+    "data science": {
+        "titulo": "O que é Ciência de Dados (Data Science)?",
+        "descricao": "Ciência de Dados é um campo interdisciplinar que usa métodos científicos, processos, algoritmos e sistemas para extrair conhecimento e insights de dados. Envolve estatística, análise de dados, machine learning e visualização de dados. Python, com bibliotecas como Pandas e Scikit-learn, é a linguagem mais popular na área."
+    },
+    "biblioteca": {
+        "titulo": "O que é uma Biblioteca (Library)?",
+        "descricao": "Em programação, uma biblioteca é uma coleção de código pré-escrito (funções, classes) que os desenvolvedores podem usar para realizar tarefas comuns sem ter que escrever o código do zero. Diferente de um framework, o desenvolvedor 'chama' a biblioteca, mantendo o controle sobre o fluxo da aplicação. React e jQuery são exemplos de bibliotecas."
+    },
+    "cache": {
+        "titulo": "O que é Cache?",
+        "descricao": "Cache é uma camada de armazenamento de dados de alta velocidade que guarda um subconjunto de dados, geralmente transitórios, para que futuras solicitações desses dados sejam atendidas mais rapidamente. O uso de cache melhora a performance ao reduzir a necessidade de acessar uma camada de armazenamento mais lenta, como um banco de dados."
+    },
+    "segurança": {
+        "titulo": "O que é Segurança da Informação?",
+        "descricao": "Segurança da Informação é a prática de proteger informações e sistemas de informação contra acesso não autorizado, uso, divulgação, alteração ou destruição. Em desenvolvimento, isso inclui práticas como escrita de código seguro, criptografia, autenticação e proteção contra vulnerabilidades."
+    },
+    "blockchain": {
+        "titulo": "O que é Blockchain?",
+        "descricao": "Blockchain é uma tecnologia de registro distribuído, imutável e descentralizado. Funciona como um 'livro-razão' digital onde as transações são registradas em 'blocos' e encadeadas de forma criptográfica. É a tecnologia por trás das criptomoedas como Bitcoin e Ethereum, e de aplicações descentralizadas."
+    },
+    "compilador": {
+        "titulo": "O que é um Compilador?",
+        "descricao": "Um compilador é um programa que traduz o código-fonte escrito em uma linguagem de programação de alto nível (como C++ ou Rust) para uma linguagem de baixo nível (como linguagem de máquina), criando um arquivo executável. O processo de compilação ocorre antes da execução do programa. Svelte é um exemplo de framework que atua como um compilador."
+    },
+    "spa": {
+        "titulo": "O que é uma SPA (Single-Page Application)?",
+        "descricao": "Uma SPA é uma aplicação web que funciona dentro de uma única página HTML. Em vez de recarregar a página inteira a cada interação, ela carrega dinamicamente apenas o conteúdo necessário, geralmente através de APIs. Isso resulta em uma experiência de usuário mais rápida e fluida, semelhante a um aplicativo de desktop. Vue.js e React são comumente usados para criar SPAs."
+    },
+    "microsoft": {
+        "titulo": "Quem é a Microsoft?",
+        "descricao": "A Microsoft é uma das maiores empresas de tecnologia do mundo, conhecida pelo sistema operacional Windows, a suíte de produtividade Office e a plataforma de nuvem Azure. No mundo do desenvolvimento, ela é a criadora de tecnologias influentes como a linguagem C#, a plataforma .NET e o editor de código Visual Studio Code."
+    },
+    "apple": {
+        "titulo": "Quem é a Apple?",
+        "descricao": "A Apple é uma empresa de tecnologia famosa por seus produtos de hardware como o iPhone, iPad e Mac. Para desenvolvedores, ela define o ecossistema de desenvolvimento para seus dispositivos, criando a linguagem de programação Swift, o framework de UI SwiftUI e o ambiente de desenvolvimento Xcode para a criação de aplicativos para iOS, macOS e outros de seus sistemas operacionais."
+    }
+}

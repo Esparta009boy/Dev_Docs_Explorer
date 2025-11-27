@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>DevDocs Explorer – Guia das Linguagens</title>
+</head>
+<body>
+    <header>
+        <div class="titulo-container">
+            <h1>DevDocs Explorer - Guia das Linguagens</h1>
+            <h2>Cyber Program - By Ronaldo Rozendo</h2>
+        </div>
+    
+
+    
+        <div> 
+            <input type="text" id="busca-input" placeholder="digite uma linguagem de programação">
+            <button id="botao-busca" onclick="iniciarBusca()">Buscar</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- O container de cards será preenchido pelo script.js -->
+        <section class="card-container"></section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-location">
+            Brasil
+        </div>
+        <ul class="footer-links">
+            <li>
+                <a href="https://github.com/Esparta009boy" target="_blank" rel="noopener noreferrer"><i class="devicon-github-original"></i> GitHub</a>
+            </li>
+            <li>
+                <a href="https://www.youtube.com/@ronaldocibertech" target="_blank" rel="noopener noreferrer"><i class="devicon-youtube-original"></i> Youtube</a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/in/ronaldo-souza-ciber/" target="_blank" rel="noopener noreferrer"><i class="devicon-linkedin-plain"></i> LinkedIn</a>
+            </li>
+        </ul>
+    </footer>
+
+    <!-- Modal para Explicações -->
+    <div id="modal-explicacao" class="modal-overlay" style="display: none;">
+      <div class="modal-content">
+        <button id="modal-fechar" class="modal-fechar-btn">&times;</button>
+        <h2 id="modal-titulo"></h2>
+        <p id="modal-descricao"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
